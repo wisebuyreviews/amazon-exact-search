@@ -32,11 +32,11 @@ DOWNLOADS = os.path.join(os.path.expanduser("~"), "Downloads")
 MAC = sys.platform == "darwin"
 KEY = "Cmd" if MAC else "Ctrl"  # Mac keyboards use Cmd+A / Cmd+C
 
-VERSION = "1.2"
+VERSION = "1.3"
 VERSION_DATE = "Dec 7, 2026"
 # Links for the Help menu. Change them here if they move.
 CHANNEL_URL = "https://www.youtube.com/@wisebuyreviews"  # the channel
-YOUTUBE_URL = CHANNEL_URL  # the video (put the video link here once it is posted)
+YOUTUBE_URL = "https://youtu.be/5HKF0tvj2cI"  # the "Screw That!" video
 GITHUB_URL = "https://github.com/wisebuyreviews/amazon-exact-search"  # newest version
 IDEAS_URL = GITHUB_URL + "/issues"  # comments and ideas go to GitHub "Issues"
 LOCAL_NOTE = "100% local: everything runs on YOUR computer. Nothing goes to the cloud. No uploads, no AI needed."

@@ -6,7 +6,7 @@
 |---|---|
 | 📥 **Request your Amazon order file** (choose "Your Orders") | [https://www.amazon.com/hz/privacy-central/data-requests/preview.html](https://www.amazon.com/hz/privacy-central/data-requests/preview.html) |
 | ⬇️ **Download this program** | Click the green **Code** button above → **Download ZIP** |
-| ▶️ **How-to video** | [Wisebuy Reviews on YouTube](https://www.youtube.com/@wisebuyreviews) |
+| ▶️ **How-to video** | ["Screw That!" on YouTube](https://youtu.be/5HKF0tvj2cI) |
 | 💬 **Ideas or problems** | [Send them here (Issues)](https://github.com/wisebuyreviews/amazon-exact-search/issues) |
 
 ## The problem
@@ -160,7 +160,7 @@ and it builds the same program from scratch.
   **Help → Send a comment or idea** in the program).
 - To update: download the newest `amazon_exact_search.pyw` from this page and replace your old one.
   Your loaded orders (`my-amazon-orders.json`) are kept. **Help → About** shows your version.
-- Watch the how-to video on the **Wisebuy Reviews** YouTube channel: https://www.youtube.com/@wisebuyreviews
+- Watch the how-to video: https://youtu.be/5HKF0tvj2cI (more on https://www.youtube.com/@wisebuyreviews)
 
 ## License
 
