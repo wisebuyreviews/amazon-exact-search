@@ -1,0 +1,9 @@
+# Your private Amazon data - never upload
+my-amazon-orders.json
+*.zip
+*.csv
+# Python / build output
+__pycache__/
+build/
+dist/
+*.spec
