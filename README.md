@@ -2,6 +2,13 @@
 
 **Find the exact thing you bought on Amazon. No more scrolling through pages of near matches.**
 
+| Quick links | |
+|---|---|
+| 📥 **Request your Amazon order file** (choose "Your Orders") | [https://www.amazon.com/hz/privacy-central/data-requests/preview.html](https://www.amazon.com/hz/privacy-central/data-requests/preview.html) |
+| ⬇️ **Download this program** | Click the green **Code** button above → **Download ZIP** |
+| ▶️ **How-to video** | [Wisebuy Reviews on YouTube](https://www.youtube.com/@wisebuyreviews) |
+| 💬 **Ideas or problems** | [Send them here (Issues)](https://github.com/wisebuyreviews/amazon-exact-search/issues) |
+
 ## The problem
 
 Amazon's "Search all orders" box returns loose matches. Search your orders for
@@ -30,7 +37,8 @@ Same example: `klein screwdriver` gives **3 exact matches** in a fraction of a s
 ## How it works
 
 1. **Your full history** comes from Amazon's official **"Request your data" → "Your Orders"**
-   download (a `.zip`). Every customer can request it.
+   download (a `.zip`). Every customer can request it here:
+   **[Request your Amazon order file](https://www.amazon.com/hz/privacy-central/data-requests/preview.html)**
 2. **Orders placed after that file** are added by copying: the program opens your Amazon orders
    page, you press `Ctrl+A`, `Ctrl+C` (Mac: `Cmd+A`, `Cmd+C`), and it reads the copied page (only real order pages
    are accepted).
@@ -72,7 +80,7 @@ text editor and save it as `amazon_exact_search.pyw`.
 ## Get your Amazon order file (one time)
 
 1. In the program click **Get newer file from Amazon**. This opens Amazon's page:
-   https://www.amazon.com/hz/privacy-central/data-requests/preview.html
+   **[https://www.amazon.com/hz/privacy-central/data-requests/preview.html](https://www.amazon.com/hz/privacy-central/data-requests/preview.html)**
 2. Choose **Your Orders** and submit the request.
 3. Amazon emails you a download link. Amazon says it can take up to a month; it's often much sooner.
 4. Click **Download** next to **Your Orders.zip**. It goes to your **Downloads** folder.
