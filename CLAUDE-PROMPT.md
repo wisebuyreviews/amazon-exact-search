@@ -65,7 +65,7 @@ HARD RULES
   (only if >1) · Order <id> · status (only if Cancelled/unusual)", and buttons
   "Copy link" (copies https://www.amazon.com/dp/<ASIN> and shows a small "Link copied!" toast),
   "Open item", "Open order" (https://www.amazon.com/gp/your-account/order-details?orderID=<id>).
-- Dates shown like "Dec 5, 2026". Mouse wheel scrolls the list.
+- Dates shown like "Nov 26, 2026". Mouse wheel scrolls the list.
 
 4) ADD NEW ORDERS BY COPYING (Windows only; skip this feature on other systems, don't crash)
 - "Add new orders" opens https://www.amazon.com/your-orders/orders?timeFilter=X where X is

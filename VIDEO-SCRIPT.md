@@ -27,7 +27,7 @@ the official data file Amazon gives every customer."
 **SAY:**
 - "Type words. Only items with **every** word show up, instantly."
 - "Every result has **Copy link**, **Open item**, and **Open order**."
-- "This yellow box tells you exactly what your search covers: my orders from 2015 to last week, 14,000 items."
+- "This yellow box tells you exactly what your search covers: my orders from 2016 to last week, thousands of items."
 - "It's offline and private. Nothing gets uploaded."
 
 ## 4. Install (1:40–3:00)
@@ -53,7 +53,7 @@ Mine came in about two days. Amazon says up to a month."
 **[SHOW]** Try 2–3 of your own searches. Show **words must be in this exact order**.
 
 ## 7. Keeping it up to date (5:00–6:00)
-**[SHOW]** The yellow box: "Orders placed after Dec 5, 2026 are not in your search yet."
+**[SHOW]** The yellow box: "Orders placed after Nov 26, 2026 are not in your search yet."
 **SAY:** "New orders since the file? Click 'Add new orders'. Amazon opens your orders. Press Ctrl+A,
 Ctrl+C. Next page, again, until you reach the date in the yellow box."
 **[SHOW]** Toast "Added 12 new items, all caught up!" and the date moves forward.

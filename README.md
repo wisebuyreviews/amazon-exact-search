@@ -89,7 +89,7 @@ text editor and save it as `amazon_exact_search.pyw`.
 
 The yellow box at the top shows exactly what your search covers, for example:
 
-> **Your search has orders from Nov 9, 2015 to Dec 5, 2026 (14,186 items)**
+> **Your search has orders from Mar 14, 2016 to Nov 26, 2026 (12,847 items)**
 
 ## Search
 
@@ -102,7 +102,7 @@ Type words in the big box. Results appear as you type, newest first.
 
 ## Add orders you placed after the file
 
-The yellow box tells you the date, for example *"Orders placed after Dec 5, 2026 are not in your search yet."*
+The yellow box tells you the date, for example *"Orders placed after Nov 26, 2026 are not in your search yet."*
 
 1. Click **Add new orders**. Your Amazon orders page opens in your browser, newest first.
    Sign in to Amazon there if asked.
